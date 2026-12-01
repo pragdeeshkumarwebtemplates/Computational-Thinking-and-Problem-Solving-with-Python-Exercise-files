@@ -1,0 +1,6 @@
+Arun,92 
+Priya,68
+Kumar,75 
+Divya,55 
+Ravi,85
+Swathi,78

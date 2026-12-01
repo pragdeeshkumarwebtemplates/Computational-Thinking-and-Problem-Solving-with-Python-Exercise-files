@@ -1,0 +1,46 @@
+import random  # 'import' brings in external modules
+
+# 'def' defines a new function; 'None' represents a missing default value
+def evaluate_scores(scores, passing_mark=50, bonus=None):
+    # 'if' and 'is not' check whether a bonus was provided
+    if bonus is not None:
+        use_bonus = True   # 'True' is a boolean keyword
+    else:
+        use_bonus = False  # 'False' is a boolean keyword
+
+    passed_count = 0
+
+    # 'for' and 'in' iterate over each item in the list
+    for score in scores:
+        if use_bonus:
+            score += bonus
+
+        # 'if' and 'else' control conditional logic
+        if score >= passing_mark:
+            print(f"Score {score}: Pass")
+            passed_count += 1
+        else:
+            print(f"Score {score}: Fail")
+
+    # 'return' sends the final result back to the caller
+    return passed_count
+
+
+# 'try' and 'except' handle runtime errors safely
+try:
+    student_scores = [45, 78, 88, 32, 60]
+    total_passed = evaluate_scores(student_scores, bonus=5)
+    print(f"Total students passed: {total_passed}")
+
+    # 'while' and 'break' create a controlled loop
+    attempts = 0
+    while True:
+        attempts += 1
+        pick = random.choice(student_scores)
+        if pick > 70:
+            print(f"Found high score {pick} after {attempts} attempt(s).")
+            break  # 'break' exits the loop immediately
+
+except Exception as error:
+    # 'as' assigns the caught exception to a variable
+    print(f"An unexpected error occurred: {error}")

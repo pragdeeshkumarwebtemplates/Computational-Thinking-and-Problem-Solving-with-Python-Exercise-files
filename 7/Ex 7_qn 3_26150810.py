@@ -1,0 +1,6 @@
+f1 = open("code.txt", "r")
+f2 = open("recordcode.txt", "w")
+r = f1.read()
+f2.write(r)
+f1.close()
+f2.close()

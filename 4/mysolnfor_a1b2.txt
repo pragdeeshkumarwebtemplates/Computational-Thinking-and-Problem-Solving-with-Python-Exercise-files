@@ -1,0 +1,15 @@
+new_str = ""
+stri = "aaabbccccd"
+count=1
+
+for i in stri:
+    if i not in new_str:
+        if count!=1:
+            new_str+=str(count)
+            count=1
+        new_str += i
+            
+    elif i in new_str:
+        count+=1
+
+print(new_str)

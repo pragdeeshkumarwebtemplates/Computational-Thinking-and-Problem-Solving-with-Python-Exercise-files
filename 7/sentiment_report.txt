@@ -1,0 +1,10 @@
+Review: The product is excellent and easy to use. | Classification: Positive
+Review: The quality is poor and disappointing. | Classification: Negative
+Review: The delivery was fast and the service was good. | Classification: Positive
+Review: The product is bad and expensive. | Classification: Negative
+Review: The product is average. | Classification: Neutral
+
+--- Category Summary ---
+Total Positive Reviews: 2
+Total Negative Reviews: 2
+Total Neutral Reviews: 1

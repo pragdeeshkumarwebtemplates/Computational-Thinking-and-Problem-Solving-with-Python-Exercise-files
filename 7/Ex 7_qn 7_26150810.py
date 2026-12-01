@@ -1,0 +1,10 @@
+def sort_studentname():
+    f1 = open("student.txt", "r")
+    f2 = open("sortstudent.txt", "w")
+    r = f1.read()
+    rs = r.split()
+    rs.sort()
+    f2.write("\n".join(rs) + "\n")
+    f1.close()
+    f2.close()
+sort_studentname()
